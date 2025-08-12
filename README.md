@@ -1,2 +1,0 @@
-# asoschilar-figma
-# asoschilar-figma
